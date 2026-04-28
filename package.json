@@ -1,0 +1,17 @@
+{
+  "name": "herness-demo",
+  "version": "1.0.0",
+  "description": "Herness multi-agent development workflow plugin for Claude Code",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiritoko1029/my-herness-skill.git"
+  },
+  "homepage": "https://github.com/kiritoko1029/my-herness-skill",
+  "files": [
+    ".claude-plugin/",
+    "skills/",
+    "agents/",
+    "agent-memory/"
+  ]
+}

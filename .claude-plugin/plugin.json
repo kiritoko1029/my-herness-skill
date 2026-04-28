@@ -1,0 +1,19 @@
+{
+  "name": "herness-demo",
+  "version": "1.0.0",
+  "description": "Herness multi-agent development workflow: automated planning, implementation, review, and full-pipeline development with 5 coordinated agents.",
+  "author": {
+    "name": "kiritoko1029"
+  },
+  "homepage": "https://github.com/kiritoko1029/my-herness-skill",
+  "repository": "https://github.com/kiritoko1029/my-herness-skill",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "multi-agent",
+    "planning",
+    "code-generation",
+    "code-review",
+    "workflow"
+  ]
+}

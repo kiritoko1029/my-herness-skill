@@ -1,0 +1,3 @@
+- [User Profile](user_profile.md) — User role and preferences for Herness project
+- [Project Context](herness_project_context.md) — Planning status, key decisions, document paths
+- [Planning Feedback](planning_feedback.md) — Doc-evaluator scoring patterns and required sections
